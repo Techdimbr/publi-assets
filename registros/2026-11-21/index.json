@@ -1,0 +1,31 @@
+[
+  {
+    "hora": "14:57",
+    "tema": "noticias",
+    "titulo": "IA Corporativa: 5 erros fatais na governança que comprometem sua adoção segura",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h57-noticias.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122145818493390486",
+      "instagram": "https://www.instagram.com/p/DgA0aC-moal/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4035455848206205987",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7529966116366901249/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122145818493390486",
+      "instagram": "17952377859357329",
+      "instagram_stories": "18067732208716472",
+      "linkedin": "urn:li:share:7529966116366901249"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
+  }
+]
