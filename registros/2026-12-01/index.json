@@ -1,0 +1,30 @@
+[
+  {
+    "hora": "01:37",
+    "tema": "hacker",
+    "titulo": "easyDNS Breach: Chaves AWS e senhas expostas alertam para segurança de terceiros",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "01h37-hacker.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122147918817390486",
+      "instagram": "https://www.instagram.com/p/DgZIwNPCVTy/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4042300746359902365",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122147918817390486",
+      "instagram": "18113045537632095",
+      "instagram_stories": "18141342676645307"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
+  }
+]
