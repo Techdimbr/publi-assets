@@ -52,5 +52,31 @@
     "comentou": [
       "facebook"
     ]
+  },
+  {
+    "hora": "06:27",
+    "tema": "servico",
+    "titulo": "Software sob Medida: Sua PME precisa de soluções que se encaixem perfeitamente",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "06h27-servico.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122147952897390486",
+      "instagram": "https://www.instagram.com/p/DgZp9g4Dfa8/",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122147952897390486",
+      "instagram": "18122018957279425"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]
