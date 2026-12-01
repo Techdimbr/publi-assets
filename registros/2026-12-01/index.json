@@ -26,5 +26,31 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "04:46",
+    "tema": "dica",
+    "titulo": "Atualizações: Por que manter software em dia é sua primeira linha de defesa contra ataques",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "04h46-dica.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122147941077390486",
+      "instagram": "https://www.instagram.com/p/DgZee17jpOh/",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122147941077390486",
+      "instagram": "18140626777733316"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]

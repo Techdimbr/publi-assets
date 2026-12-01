@@ -16,3 +16,12 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 01:37 | 💬 comentou | Cibersegurança · IA · Hacker | instagram | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.instagram.com/p/DgZIwNPCVTy/) |
 | 01:37 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
 | 01:37 | 📱 story | Cibersegurança · IA · Hacker | instagram_stories | id 18141342676645307 | agendamento automático |  | [abrir](https://www.instagram.com/stories/techdimbr/4042300746359902365) |
+| 04:46 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/46601051848) |
+| 04:46 | 🗓️ planejado | Conhecimento |  | pauta: Atualizações: Por que manter software em dia é sua primeira linha de defesa contra ataques — curadoria: Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash) | agendamento automático |  |  |
+| 04:46 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 04:46 | ❌ falhou | Conhecimento | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | agendamento automático |  |  |
+| 04:46 | 🖼️ gerado | Conhecimento | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 04:46 | ✅ publicado | Conhecimento | facebook | id 1167193706481148_122147941077390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122147941077390486) |
+| 04:46 | 💬 comentou | Conhecimento | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122147941077390486) |
+| 04:46 | 🖼️ gerado | Conhecimento | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 04:46 | ✅ publicado | Conhecimento | instagram | id 18140626777733316 | agendamento automático |  | [abrir](https://www.instagram.com/p/DgZee17jpOh/) |
