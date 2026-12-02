@@ -28,3 +28,12 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 09:24 | 💬 comentou | Cibersegurança · IA · Hacker | instagram | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.instagram.com/p/DgcjDE1m9Ga/) |
 | 09:24 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
 | 09:24 | 📱 story | Cibersegurança · IA · Hacker | instagram_stories | id 18025783241940682 | agendamento automático |  | [abrir](https://www.instagram.com/stories/techdimbr/4043260809535254835) |
+| 11:30 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/46903065384) |
+| 11:30 | 🗓️ planejado | Conhecimento |  | pauta: SHADOW IT: O risco invisível que PMEs precisam controlar urgentemente — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 11:30 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 11:30 | ❌ falhou | Conhecimento | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | agendamento automático |  |  |
+| 11:30 | 🖼️ gerado | Conhecimento | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 11:30 | ✅ publicado | Conhecimento | facebook | id 1167193706481148_122148205083390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148205083390486) |
+| 11:30 | 💬 comentou | Conhecimento | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148205083390486) |
+| 11:30 | 🖼️ gerado | Conhecimento | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 11:30 | ✅ publicado | Conhecimento | instagram | id 18140844997678475 | agendamento automático |  | [abrir](https://www.instagram.com/p/DgcxbI7Gkr2/) |

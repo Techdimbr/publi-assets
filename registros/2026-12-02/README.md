@@ -6,5 +6,6 @@ Tudo que a automação publicou (ou tentou publicar) neste dia.
 |---|---|---|---|---|---|---|
 | 05:55 | Notícias de Tecnologia | [Ataque cibernético à Estapar expõe dados de cartões e documentos de clientes em base legada](05h55-noticias.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148156213390486) | [✅](https://www.instagram.com/p/DgcLFdEDX66/) | [✅](https://www.instagram.com/stories/techdimbr/4043155461494392423) | ❌ |
 | 09:24 | Cibersegurança · IA · Hacker | [SEGURANÇA: Ataques assistidos por IA aceleram invasões corporativas](09h24-hacker.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148185469390486) | [✅](https://www.instagram.com/p/DgcjDE1m9Ga/) | [✅](https://www.instagram.com/stories/techdimbr/4043260809535254835) | ❌ |
+| 11:30 | Conhecimento | [SHADOW IT: O risco invisível que PMEs precisam controlar urgentemente](11h30-dica.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148205083390486) | [✅](https://www.instagram.com/p/DgcxbI7Gkr2/) | — | ❌ |
 
 ✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica

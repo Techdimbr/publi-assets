@@ -54,5 +54,31 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "11:30",
+    "tema": "dica",
+    "titulo": "SHADOW IT: O risco invisível que PMEs precisam controlar urgentemente",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "11h30-dica.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148205083390486",
+      "instagram": "https://www.instagram.com/p/DgcxbI7Gkr2/",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148205083390486",
+      "instagram": "18140844997678475"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]
