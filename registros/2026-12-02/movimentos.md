@@ -37,3 +37,12 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 11:30 | 💬 comentou | Conhecimento | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148205083390486) |
 | 11:30 | 🖼️ gerado | Conhecimento | instagram | 1 imagem(ns) | agendamento automático |  |  |
 | 11:30 | ✅ publicado | Conhecimento | instagram | id 18140844997678475 | agendamento automático |  | [abrir](https://www.instagram.com/p/DgcxbI7Gkr2/) |
+| 13:17 | ▶️ iniciado | TECHDIM · Serviços |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/46923974305) |
+| 13:17 | 🗓️ planejado | TECHDIM · Serviços |  | pauta: INFRAESTRUTURA: Migração de servidor sem parar a operação da PME — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 13:17 | 🖼️ gerado | TECHDIM · Serviços | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 13:17 | ❌ falhou | TECHDIM · Serviços | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | agendamento automático |  |  |
+| 13:17 | 🖼️ gerado | TECHDIM · Serviços | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 13:17 | ✅ publicado | TECHDIM · Serviços | facebook | id 1167193706481148_122148222111390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148222111390486) |
+| 13:17 | 💬 comentou | TECHDIM · Serviços | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148222111390486) |
+| 13:17 | 🖼️ gerado | TECHDIM · Serviços | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 13:17 | ✅ publicado | TECHDIM · Serviços | instagram | id 17970031179195905 | agendamento automático |  | [abrir](https://www.instagram.com/p/Dgc9p01GxJG/) |

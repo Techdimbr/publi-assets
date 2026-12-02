@@ -80,5 +80,31 @@
     "comentou": [
       "facebook"
     ]
+  },
+  {
+    "hora": "13:17",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: Migração de servidor sem parar a operação da PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "13h17-servico.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148222111390486",
+      "instagram": "https://www.instagram.com/p/Dgc9p01GxJG/",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148222111390486",
+      "instagram": "17970031179195905"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]
