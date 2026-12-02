@@ -1,0 +1,9 @@
+# Registros de 2026-12-02
+
+Tudo que a automação publicou (ou tentou publicar) neste dia.
+
+| Hora | Tema | Título | Facebook | Instagram | Stories | LinkedIn |
+|---|---|---|---|---|---|---|
+| 05:55 | Notícias de Tecnologia | [Ataque cibernético à Estapar expõe dados de cartões e documentos de clientes em base legada](05h55-noticias.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148156213390486) | [✅](https://www.instagram.com/p/DgcLFdEDX66/) | [✅](https://www.instagram.com/stories/techdimbr/4043155461494392423) | ❌ |
+
+✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
