@@ -28,3 +28,12 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 13:28 | 💬 comentou | Cibersegurança · IA · Hacker | instagram | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.instagram.com/p/DgfjsohkTB6/) |
 | 13:28 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
 | 13:28 | 📱 story | Cibersegurança · IA · Hacker | instagram_stories | id 17963018961272693 | agendamento automático |  | [abrir](https://www.instagram.com/stories/techdimbr/4044108092741089867) |
+| 15:54 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47178810050) |
+| 15:54 | 🗓️ planejado | Conhecimento |  | pauta: FIREWALL corporativo: saiba se ele está realmente configurado ou apenas ligado — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 15:54 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 15:54 | ❌ falhou | Conhecimento | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | agendamento automático |  |  |
+| 15:54 | 🖼️ gerado | Conhecimento | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 15:54 | ✅ publicado | Conhecimento | facebook | id 1167193706481148_122148446559390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148446559390486) |
+| 15:54 | 💬 comentou | Conhecimento | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148446559390486) |
+| 15:54 | 🖼️ gerado | Conhecimento | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 15:54 | ✅ publicado | Conhecimento | instagram | id 17918665779511819 | agendamento automático |  | [abrir](https://www.instagram.com/p/Dgf0bChjWBu/) |

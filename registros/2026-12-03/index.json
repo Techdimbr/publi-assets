@@ -54,5 +54,31 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "15:54",
+    "tema": "dica",
+    "titulo": "FIREWALL corporativo: saiba se ele está realmente configurado ou apenas ligado",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h54-dica.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148446559390486",
+      "instagram": "https://www.instagram.com/p/Dgf0bChjWBu/",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148446559390486",
+      "instagram": "17918665779511819"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]
