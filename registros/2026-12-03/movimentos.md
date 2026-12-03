@@ -37,3 +37,12 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 15:54 | 💬 comentou | Conhecimento | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148446559390486) |
 | 15:54 | 🖼️ gerado | Conhecimento | instagram | 1 imagem(ns) | agendamento automático |  |  |
 | 15:54 | ✅ publicado | Conhecimento | instagram | id 17918665779511819 | agendamento automático |  | [abrir](https://www.instagram.com/p/Dgf0bChjWBu/) |
+| 17:36 | ▶️ iniciado | TECHDIM · Serviços |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47197649052) |
+| 17:36 | 🗓️ planejado | TECHDIM · Serviços |  | pauta: INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 17:36 | 🖼️ gerado | TECHDIM · Serviços | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 17:36 | ❌ falhou | TECHDIM · Serviços | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | agendamento automático |  |  |
+| 17:36 | 🖼️ gerado | TECHDIM · Serviços | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 17:36 | ✅ publicado | TECHDIM · Serviços | facebook | id 1167193706481148_122148463203390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148463203390486) |
+| 17:36 | 💬 comentou | TECHDIM · Serviços | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148463203390486) |
+| 17:36 | 🖼️ gerado | TECHDIM · Serviços | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 17:36 | ✅ publicado | TECHDIM · Serviços | instagram | id 18352952797250129 | agendamento automático |  | [abrir](https://www.instagram.com/p/DggAMUZo1zJ/) |
