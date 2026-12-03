@@ -16,3 +16,15 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 10:19 | 💬 comentou | Notícias de Tecnologia | instagram | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.instagram.com/p/DgfOFUij3z3/) |
 | 10:19 | 🖼️ gerado | Notícias de Tecnologia | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
 | 10:19 | 📱 story | Notícias de Tecnologia | instagram_stories | id 18086754614578382 | agendamento automático |  | [abrir](https://www.instagram.com/stories/techdimbr/4044013030560504300) |
+| 13:28 | ▶️ iniciado | Cibersegurança · IA · Hacker |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47150712455) |
+| 13:28 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: HPE CORRIGE FALHAS CRÍTICAS QUE PERMITE ACESSO TOTAL A DISPOSITIVOS — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 13:28 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 13:28 | ❌ falhou | Cibersegurança · IA · Hacker | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | agendamento automático |  |  |
+| 13:28 | 🖼️ gerado | Cibersegurança · IA · Hacker | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 13:28 | ✅ publicado | Cibersegurança · IA · Hacker | facebook | id 1167193706481148_122148429483390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148429483390486) |
+| 13:28 | 💬 comentou | Cibersegurança · IA · Hacker | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148429483390486) |
+| 13:28 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 13:28 | ✅ publicado | Cibersegurança · IA · Hacker | instagram | id 18031978028876732 | agendamento automático |  | [abrir](https://www.instagram.com/p/DgfjsohkTB6/) |
+| 13:28 | 💬 comentou | Cibersegurança · IA · Hacker | instagram | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.instagram.com/p/DgfjsohkTB6/) |
+| 13:28 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
+| 13:28 | 📱 story | Cibersegurança · IA · Hacker | instagram_stories | id 17963018961272693 | agendamento automático |  | [abrir](https://www.instagram.com/stories/techdimbr/4044108092741089867) |
