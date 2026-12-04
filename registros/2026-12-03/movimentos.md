@@ -49,3 +49,15 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 23:33 | ▶️ iniciado | Notícias de Tecnologia |  | ensaio: nada será publicado | disparo manual | 🧪 | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47252452244) |
 | 23:33 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: Criptografia pós-quântica: EUA descartam risco imediato apontado por IA — curadoria: Claude (Routine) — pauta do dia | disparo manual | 🧪 |  |
 | 23:33 | 🧪 ensaio | Notícias de Tecnologia | linkedin | 1 imagem(ns) conferido(s); nada publicado | disparo manual | 🧪 |  |
+| 23:49 | ▶️ iniciado | Notícias de Tecnologia |  | execução iniciada | disparo manual |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47254427692) |
+| 23:49 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: Criptografia pós-quântica: EUA descartam risco imediato apontado por IA — curadoria: Claude (Routine) — pauta do dia | disparo manual |  |  |
+| 23:49 | 🖼️ gerado | Notícias de Tecnologia | linkedin | 1 imagem(ns) | disparo manual |  |  |
+| 23:49 | ❌ falhou | Notícias de Tecnologia | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65602,"code":"EXPIRED_ACCESS_TOKEN","message":"The token used in the request has expired"} | disparo manual |  |  |
+| 23:49 | 🖼️ gerado | Notícias de Tecnologia | facebook | 1 imagem(ns) | disparo manual |  |  |
+| 23:49 | ✅ publicado | Notícias de Tecnologia | facebook | id 1167193706481148_122148505941390486 | disparo manual |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148505941390486) |
+| 23:49 | 💬 comentou | Notícias de Tecnologia | facebook | primeiro comentário com fontes e site | disparo manual |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148505941390486) |
+| 23:49 | 🖼️ gerado | Notícias de Tecnologia | instagram | 1 imagem(ns) | disparo manual |  |  |
+| 23:49 | ✅ publicado | Notícias de Tecnologia | instagram | id 18094752842678439 | disparo manual |  | [abrir](https://www.instagram.com/p/Dggq05VGALW/) |
+| 23:49 | 💬 comentou | Notícias de Tecnologia | instagram | primeiro comentário com fontes e site | disparo manual |  | [abrir](https://www.instagram.com/p/Dggq05VGALW/) |
+| 23:49 | 🖼️ gerado | Notícias de Tecnologia | instagram_stories | 1 imagem(ns) | disparo manual |  |  |
+| 23:49 | 📱 story | Notícias de Tecnologia | instagram_stories | id 18101590481240869 | disparo manual |  | [abrir](https://www.instagram.com/stories/techdimbr/4044420960765901832) |

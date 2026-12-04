@@ -106,5 +106,33 @@
     "comentou": [
       "facebook"
     ]
+  },
+  {
+    "hora": "23:49",
+    "tema": "noticias",
+    "titulo": "Criptografia pós-quântica: EUA descartam risco imediato apontado por IA",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "23h49-noticias.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148505941390486",
+      "instagram": "https://www.instagram.com/p/Dggq05VGALW/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4044420960765901832",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148505941390486",
+      "instagram": "18094752842678439",
+      "instagram_stories": "18101590481240869"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
   }
 ]

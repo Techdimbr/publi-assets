@@ -8,5 +8,6 @@ Tudo que a automação publicou (ou tentou publicar) neste dia.
 | 13:28 | Cibersegurança · IA · Hacker | [HPE CORRIGE FALHAS CRÍTICAS QUE PERMITE ACESSO TOTAL A DISPOSITIVOS](13h28-hacker.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148429483390486) | [✅](https://www.instagram.com/p/DgfjsohkTB6/) | [✅](https://www.instagram.com/stories/techdimbr/4044108092741089867) | ❌ |
 | 15:54 | Conhecimento | [FIREWALL corporativo: saiba se ele está realmente configurado ou apenas ligado](15h54-dica.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148446559390486) | [✅](https://www.instagram.com/p/Dgf0bChjWBu/) | — | ❌ |
 | 17:36 | TECHDIM · Serviços | [INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME](17h36-servico.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148463203390486) | [✅](https://www.instagram.com/p/DggAMUZo1zJ/) | — | ❌ |
+| 23:49 | Notícias de Tecnologia | [Criptografia pós-quântica: EUA descartam risco imediato apontado por IA](23h49-noticias.md) | [✅](https://www.facebook.com/122132402349390486/posts/122148505941390486) | [✅](https://www.instagram.com/p/Dggq05VGALW/) | [✅](https://www.instagram.com/stories/techdimbr/4044420960765901832) | ❌ |
 
 ✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
