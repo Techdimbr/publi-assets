@@ -14,3 +14,13 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 00:25 | 🧪 ensaio | Notícias de Tecnologia | facebook | 1 imagem(ns) conferido(s); nada publicado | disparo manual | 🧪 |  |
 | 00:25 | 🧪 ensaio | Notícias de Tecnologia | instagram | 1 imagem(ns) conferido(s); nada publicado | disparo manual | 🧪 |  |
 | 00:25 | 🧪 ensaio | Notícias de Tecnologia | instagram_stories | 1 imagem(ns) conferido(s); nada publicado | disparo manual | 🧪 |  |
+| 16:42 | ▶️ iniciado | Notícias de Tecnologia |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47410839279) |
+| 16:42 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: PL das Big Techs: o que muda nos mercados digitais e na infraestrutura — curadoria: Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash) | agendamento automático |  |  |
+| 16:42 | 🖼️ gerado | Notícias de Tecnologia | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 16:42 | ✅ publicado | Notícias de Tecnologia | facebook | id 1167193706481148_122148657087390486 | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148657087390486) |
+| 16:42 | 💬 comentou | Notícias de Tecnologia | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148657087390486) |
+| 16:42 | 🖼️ gerado | Notícias de Tecnologia | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 16:42 | ✅ publicado | Notícias de Tecnologia | instagram | id 18339289081263737 | agendamento automático |  | [abrir](https://www.instagram.com/p/Dgies41Eb3O/) |
+| 16:42 | 💬 comentou | Notícias de Tecnologia | instagram | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.instagram.com/p/Dgies41Eb3O/) |
+| 16:42 | 🖼️ gerado | Notícias de Tecnologia | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
+| 16:42 | 📱 story | Notícias de Tecnologia | instagram_stories | id 18132525841637940 | agendamento automático |  | [abrir](https://www.instagram.com/stories/techdimbr/4044930542838812493) |

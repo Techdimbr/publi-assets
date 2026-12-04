@@ -21,5 +21,33 @@
       "linkedin": "urn:li:share:7534451851161886720"
     },
     "comentou": []
+  },
+  {
+    "hora": "16:42",
+    "tema": "noticias",
+    "titulo": "PL das Big Techs: o que muda nos mercados digitais e na infraestrutura",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "16h42-noticias.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "-"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148657087390486",
+      "instagram": "https://www.instagram.com/p/Dgies41Eb3O/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4044930542838812493",
+      "linkedin": ""
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148657087390486",
+      "instagram": "18339289081263737",
+      "instagram_stories": "18132525841637940"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
   }
 ]
