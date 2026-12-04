@@ -61,3 +61,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 23:49 | 💬 comentou | Notícias de Tecnologia | instagram | primeiro comentário com fontes e site | disparo manual |  | [abrir](https://www.instagram.com/p/Dggq05VGALW/) |
 | 23:49 | 🖼️ gerado | Notícias de Tecnologia | instagram_stories | 1 imagem(ns) | disparo manual |  |  |
 | 23:49 | 📱 story | Notícias de Tecnologia | instagram_stories | id 18101590481240869 | disparo manual |  | [abrir](https://www.instagram.com/stories/techdimbr/4044420960765901832) |
+| 23:55 | ▶️ iniciado | Notícias de Tecnologia |  | execução iniciada | disparo manual |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47255278157) |
+| 23:55 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: Criptografia pós-quântica: EUA descartam risco imediato apontado por IA — curadoria: Claude (Routine) — pauta do dia | disparo manual |  |  |
+| 23:55 | 🖼️ gerado | Notícias de Tecnologia | linkedin | 1 imagem(ns) | disparo manual |  |  |
+| 23:55 | ❌ falhou | Notícias de Tecnologia | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 401: {"status":401,"serviceErrorCode":65600,"code":"INVALID_ACCESS_TOKEN","message":"Invalid access token"} | disparo manual |  |  |
