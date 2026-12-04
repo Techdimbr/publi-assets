@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "00:01",
+    "tema": "noticias",
+    "titulo": "DIREITO DIGITAL: Câmara aprova projeto que altera atuação de big techs",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "00h01-noticias.md",
+    "redes": {
+      "facebook": "-",
+      "instagram": "-",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7534451851161886720/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7534451851161886720"
+    },
+    "comentou": []
+  }
+]
