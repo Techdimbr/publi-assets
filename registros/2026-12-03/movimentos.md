@@ -46,3 +46,6 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 17:36 | 💬 comentou | TECHDIM · Serviços | facebook | primeiro comentário com fontes e site | agendamento automático |  | [abrir](https://www.facebook.com/122132402349390486/posts/122148463203390486) |
 | 17:36 | 🖼️ gerado | TECHDIM · Serviços | instagram | 1 imagem(ns) | agendamento automático |  |  |
 | 17:36 | ✅ publicado | TECHDIM · Serviços | instagram | id 18352952797250129 | agendamento automático |  | [abrir](https://www.instagram.com/p/DggAMUZo1zJ/) |
+| 23:33 | ▶️ iniciado | Notícias de Tecnologia |  | ensaio: nada será publicado | disparo manual | 🧪 | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/47252452244) |
+| 23:33 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: Criptografia pós-quântica: EUA descartam risco imediato apontado por IA — curadoria: Claude (Routine) — pauta do dia | disparo manual | 🧪 |  |
+| 23:33 | 🧪 ensaio | Notícias de Tecnologia | linkedin | 1 imagem(ns) conferido(s); nada publicado | disparo manual | 🧪 |  |
