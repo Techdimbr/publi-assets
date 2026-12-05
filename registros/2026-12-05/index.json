@@ -1,0 +1,31 @@
+[
+  {
+    "hora": "16:14",
+    "tema": "noticias",
+    "titulo": "NOTÍCIAS: Mercado Livre nega vazamento de dados em meio a onda de ataques",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "16h14-noticias.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148858789390486",
+      "instagram": "https://www.instagram.com/p/DglAVLRGnSN/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4045641403917271331",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535058885829824512/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148858789390486",
+      "instagram": "17921929332550934",
+      "instagram_stories": "18121890067800252",
+      "linkedin": "urn:li:share:7535058885829824512"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
+  }
+]
