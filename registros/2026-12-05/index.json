@@ -56,5 +56,32 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "20:18",
+    "tema": "dica",
+    "titulo": "Wi-Fi corporativo: 4 erros comuns de configuração que expõem sua rede",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "20h18-dica.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122148904137390486",
+      "instagram": "https://www.instagram.com/p/DglcPylDpLA/",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535120279576928256/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122148904137390486",
+      "instagram": "18122195788806482",
+      "linkedin": "urn:li:share:7535120279576928256"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]
