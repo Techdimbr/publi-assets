@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "16:14",
+    "tema": "noticias",
+    "titulo": "Criptografia e IA: vulnerabilidades encontradas não são ameaça imediata",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "16h14-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535421541287755776/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7535421541287755776"
+    },
+    "comentou": []
+  }
+]

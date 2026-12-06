@@ -1,0 +1,9 @@
+# Registros de 2026-12-06
+
+Tudo que a automação publicou (ou tentou publicar) neste dia.
+
+| Hora | Tema | Título | Facebook | Instagram | Stories | LinkedIn |
+|---|---|---|---|---|---|---|
+| 16:14 | Notícias de Tecnologia | [Criptografia e IA: vulnerabilidades encontradas não são ameaça imediata](16h14-noticias.md) | ❌ | ❌ | ❌ | [✅](https://www.linkedin.com/feed/update/urn:li:share:7535421541287755776/) |
+
+✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
