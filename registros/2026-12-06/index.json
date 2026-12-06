@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7535421541287755776"
     },
     "comentou": []
+  },
+  {
+    "hora": "18:46",
+    "tema": "hacker",
+    "titulo": "ALERTA FBI: Ataques cibernéticos impulsionados por IA exigem defesas automatizadas",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "18h46-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535459590331600896/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7535459590331600896"
+    },
+    "comentou": []
   }
 ]
