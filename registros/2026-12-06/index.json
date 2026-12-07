@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7535484824472494080"
     },
     "comentou": []
+  },
+  {
+    "hora": "22:57",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA corporativa: o diagnóstico que revela falhas ocultas",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "22h57-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535522845280342016/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7535522845280342016"
+    },
+    "comentou": []
   }
 ]
