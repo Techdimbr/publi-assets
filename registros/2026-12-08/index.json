@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7535958353840132096"
     },
     "comentou": []
+  },
+  {
+    "hora": "19:20",
+    "tema": "noticias",
+    "titulo": "INTELIGÊNCIA Artificial: OpenAI, Nvidia e Microsoft criam padrões para agentes",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "19h20-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7536193024645685249/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7536193024645685249"
+    },
+    "comentou": []
   }
 ]
