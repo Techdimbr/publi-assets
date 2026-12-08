@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "21:28",
+    "tema": "noticias",
+    "titulo": "INTELIGÊNCIA Artificial: Nvidia, OpenAI e Microsoft criam consórcio",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "21h28-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535862852549513217/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7535862852549513217"
+    },
+    "comentou": []
+  }
+]
