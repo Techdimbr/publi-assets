@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "00:28",
+    "tema": "hacker",
+    "titulo": "TEAMVIEWER ALERTA: Falha crítica RCE exige atualização imediata",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "00h28-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535908081105276928/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7535908081105276928"
+    },
+    "comentou": []
+  }
+]
