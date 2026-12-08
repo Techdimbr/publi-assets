@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7535908081105276928"
     },
     "comentou": []
+  },
+  {
+    "hora": "02:42",
+    "tema": "dica",
+    "titulo": "LGPD na prática: 4 itens que o auditor vai cobrar da sua PME",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "02h42-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7535941968019910656/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7535941968019910656"
+    },
+    "comentou": []
   }
 ]
