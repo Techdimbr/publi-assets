@@ -90,5 +90,26 @@
       "linkedin": "urn:li:share:7536193024645685249"
     },
     "comentou": []
+  },
+  {
+    "hora": "21:38",
+    "tema": "hacker",
+    "titulo": "PATCH TUESDAY: Microsoft corrige 1.541 falhas e zero-days em dezembro",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "21h38-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "-"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {},
+    "comentou": []
   }
 ]
