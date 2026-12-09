@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "01:54",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: O diagnóstico preventivo que revela falhas invisíveis na sua rede",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "01h54-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7536292278114566144/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7536292278114566144"
+    },
+    "comentou": []
+  }
+]
