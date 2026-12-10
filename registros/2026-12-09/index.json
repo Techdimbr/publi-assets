@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7536292278114566144"
     },
     "comentou": []
+  },
+  {
+    "hora": "22:27",
+    "tema": "noticias",
+    "titulo": "INTEL REVELA FALHA NO HYPER-THREADING: IMPACTO EM CPUS CORPORATIVAS",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "22h27-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7536602457569660928/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7536602457569660928"
+    },
+    "comentou": []
   }
 ]
