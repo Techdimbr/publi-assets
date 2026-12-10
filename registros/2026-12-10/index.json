@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7536655911193522176"
     },
     "comentou": []
+  },
+  {
+    "hora": "03:57",
+    "tema": "dica",
+    "titulo": "WI-FI CORPORATIVO: 4 erros comuns de configuração que expõem sua rede",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "03h57-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7536685412480618496/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7536685412480618496"
+    },
+    "comentou": []
   }
 ]
