@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "01:59",
+    "tema": "hacker",
+    "titulo": "FALHA NEMESIIS: Servidores IIS sob ataque zero-click após divulgação",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "01h59-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7536655911193522176/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7536655911193522176"
+    },
+    "comentou": []
+  }
+]
