@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7537072151267540992"
     },
     "comentou": []
+  },
+  {
+    "hora": "07:27",
+    "tema": "servico",
+    "titulo": "DIAGNÓSTICO de TI: descubra falhas invisíveis antes que parem sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "07h27-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537100678096404480/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537100678096404480"
+    },
+    "comentou": []
   }
 ]
