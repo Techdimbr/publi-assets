@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7537008568818896897"
     },
     "comentou": []
+  },
+  {
+    "hora": "04:04",
+    "tema": "hacker",
+    "titulo": "ALERTA FORTINET: Falha crítica em gerenciadores sob exploração ativa",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "04h04-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537049554358095872/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537049554358095872"
+    },
+    "comentou": []
   }
 ]
