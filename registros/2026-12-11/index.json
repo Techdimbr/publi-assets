@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7537049554358095872"
     },
     "comentou": []
+  },
+  {
+    "hora": "05:33",
+    "tema": "dica",
+    "titulo": "WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "05h33-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537072151267540992/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537072151267540992"
+    },
+    "comentou": []
   }
 ]
