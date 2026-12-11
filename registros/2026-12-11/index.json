@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "01:21",
+    "tema": "noticias",
+    "titulo": "NOTÍCIAS: Falha em empresa financeira bloqueia planos de aposentadoria",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "01h21-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537008568818896897/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537008568818896897"
+    },
+    "comentou": []
+  }
+]
