@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7537438509532499968"
     },
     "comentou": []
+  },
+  {
+    "hora": "07:38",
+    "tema": "servico",
+    "titulo": "Migração de servidor: leve sua infraestrutura para novo hardware sem parada",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "07h38-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537465912409653248/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537465912409653248"
+    },
+    "comentou": []
   }
 ]
