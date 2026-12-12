@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7537367661299666944"
     },
     "comentou": []
+  },
+  {
+    "hora": "04:01",
+    "tema": "hacker",
+    "titulo": "ALERTA F5: Falhas críticas em BIG-IP APM sob exploração ativa",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "04h01-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537411270262792192/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537411270262792192"
+    },
+    "comentou": []
   }
 ]
