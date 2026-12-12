@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7537411270262792192"
     },
     "comentou": []
+  },
+  {
+    "hora": "05:49",
+    "tema": "dica",
+    "titulo": "SHADOW IT: Como identificar e controlar softwares não autorizados na sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "05h49-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537438509532499968/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537438509532499968"
+    },
+    "comentou": []
   }
 ]
