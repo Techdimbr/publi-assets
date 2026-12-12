@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "01:08",
+    "tema": "noticias",
+    "titulo": "SERVIDORES WINDOWS: Falha NemesIIS mantém acessos após patch",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "01h08-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537367661299666944/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537367661299666944"
+    },
+    "comentou": []
+  }
+]
