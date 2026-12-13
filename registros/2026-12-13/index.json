@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "02:35",
+    "tema": "hacker",
+    "titulo": "HASHICORP: Vazamento no HCP Terraform afeta clientes",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "02h35-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537751917645565952/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537751917645565952"
+    },
+    "comentou": []
+  }
+]

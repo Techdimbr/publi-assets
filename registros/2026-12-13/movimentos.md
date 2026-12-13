@@ -1,0 +1,16 @@
+# Movimentações de 2026-12-13
+
+Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testado.
+
+| Hora | Movimento | Tema | Rede | Detalhe | Origem | Teste | Link |
+|---|---|---|---|---|---|---|---|
+| 02:35 | ▶️ iniciado | Cibersegurança · IA · Hacker |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/49072289183) |
+| 02:35 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: HASHICORP: Vazamento no HCP Terraform afeta clientes — curadoria: Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash) | agendamento automático |  |  |
+| 02:35 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 02:35 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7537751917645565952 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7537751917645565952/) |
+| 02:35 | 🖼️ gerado | Cibersegurança · IA · Hacker | facebook | 1 imagem(ns) | agendamento automático |  |  |
+| 02:35 | ❌ falhou | Cibersegurança · IA · Hacker | facebook | GET https://graph.facebook.com/v21.0/debug_token -> HTTP 400: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","type":"OAuthException","code":190,"error_subcode":460 | agendamento automático |  |  |
+| 02:35 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram | 1 imagem(ns) | agendamento automático |  |  |
+| 02:35 | ❌ falhou | Cibersegurança · IA · Hacker | instagram | GET https://graph.facebook.com/v21.0/debug_token -> HTTP 400: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","type":"OAuthException","code":190,"error_subcode":460 | agendamento automático |  |  |
+| 02:35 | 🖼️ gerado | Cibersegurança · IA · Hacker | instagram_stories | 1 imagem(ns) | agendamento automático |  |  |
+| 02:35 | ❌ falhou | Cibersegurança · IA · Hacker | instagram_stories | GET https://graph.facebook.com/v21.0/debug_token -> HTTP 400: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","type":"OAuthException","code":190,"error_subcode":460 | agendamento automático |  |  |
