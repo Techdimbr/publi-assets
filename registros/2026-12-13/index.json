@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7537771710540861440"
     },
     "comentou": []
+  },
+  {
+    "hora": "05:46",
+    "tema": "servico",
+    "titulo": "HARDENING DE SERVIDORES: blindando ativos essenciais contra invasões",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "05h46-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7537800176808153088/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7537800176808153088"
+    },
+    "comentou": []
   }
 ]

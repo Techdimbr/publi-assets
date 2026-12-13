@@ -6,5 +6,6 @@ Tudo que a automação publicou (ou tentou publicar) neste dia.
 |---|---|---|---|---|---|---|
 | 02:35 | Cibersegurança · IA · Hacker | [HASHICORP: Vazamento no HCP Terraform afeta clientes](02h35-hacker.md) | ❌ | ❌ | ❌ | [✅](https://www.linkedin.com/feed/update/urn:li:share:7537751917645565952/) |
 | 03:53 | Conhecimento | [MFA corporativo: por que senha forte já não basta para proteger sua PME](03h53-dica.md) | ❌ | ❌ | — | [✅](https://www.linkedin.com/feed/update/urn:li:share:7537771710540861440/) |
+| 05:46 | TECHDIM · Serviços | [HARDENING DE SERVIDORES: blindando ativos essenciais contra invasões](05h46-servico.md) | ❌ | ❌ | — | [✅](https://www.linkedin.com/feed/update/urn:li:share:7537800176808153088/) |
 
 ✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
