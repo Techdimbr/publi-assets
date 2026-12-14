@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7538104998245761024"
     },
     "comentou": []
+  },
+  {
+    "hora": "04:04",
+    "tema": "dica",
+    "titulo": "OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "04h04-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538136861165318144/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538136861165318144"
+    },
+    "comentou": []
   }
 ]
