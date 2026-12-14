@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7538136861165318144"
     },
     "comentou": []
+  },
+  {
+    "hora": "06:00",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: O suporte de TI especializado que mantém sua PME ativa",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "06h00-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538166086131748864/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538166086131748864"
+    },
+    "comentou": []
   }
 ]
