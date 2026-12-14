@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7537800176808153088"
     },
     "comentou": []
+  },
+  {
+    "hora": "23:26",
+    "tema": "noticias",
+    "titulo": "MICROSOFT ALERTA: Presidente aponta que times de TI estão sobrecarregados diante de nova onda",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "23h26-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538066924887379969/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538066924887379969"
+    },
+    "comentou": []
   }
 ]
