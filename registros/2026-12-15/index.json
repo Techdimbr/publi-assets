@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "05:34",
+    "tema": "noticias",
+    "titulo": "ZABBIX 8.0 LTS: Nova versão traz APM, agentes de IA e unificação de TI e OT",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "05h34-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538521801669111809/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538521801669111809"
+    },
+    "comentou": []
+  }
+]
