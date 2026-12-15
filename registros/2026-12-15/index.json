@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7538563575464861696"
     },
     "comentou": []
+  },
+  {
+    "hora": "10:20",
+    "tema": "dica",
+    "titulo": "Quanto custa uma hora de sistema parado na sua PME?",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "10h20-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538593934428696576/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538593934428696576"
+    },
+    "comentou": []
   }
 ]
