@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7538521801669111809"
     },
     "comentou": []
+  },
+  {
+    "hora": "08:20",
+    "tema": "hacker",
+    "titulo": "Ransomware Akira: Operação internacional desmantela grupo com mais de 300 servidores",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "08h20-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538563575464861696/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538563575464861696"
+    },
+    "comentou": []
   }
 ]
