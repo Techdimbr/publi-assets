@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7538593934428696576"
     },
     "comentou": []
+  },
+  {
+    "hora": "12:00",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: Migração de servidor sem parada para sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "12h00-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538618976566800384/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538618976566800384"
+    },
+    "comentou": []
   }
 ]
