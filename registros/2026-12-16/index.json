@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7538830339486523392"
     },
     "comentou": []
+  },
+  {
+    "hora": "03:57",
+    "tema": "hacker",
+    "titulo": "EXTENSÕES MALiciosas no Firefox visam credenciais corporativas do Banco do Brasil",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "03h57-hacker.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538859742341775360/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538859742341775360"
+    },
+    "comentou": []
   }
 ]

@@ -5,5 +5,6 @@ Tudo que a automação publicou (ou tentou publicar) neste dia.
 | Hora | Tema | Título | Facebook | Instagram | Stories | LinkedIn |
 |---|---|---|---|---|---|---|
 | 02:00 | Notícias de Tecnologia | [NVIDIA lança IA focada em decisões automatizadas sem uso de textos](02h00-noticias.md) | ❌ | ❌ | ❌ | [✅](https://www.linkedin.com/feed/update/urn:li:share:7538830339486523392/) |
+| 03:57 | Cibersegurança · IA · Hacker | [EXTENSÕES MALiciosas no Firefox visam credenciais corporativas do Banco do Brasil](03h57-hacker.md) | ❌ | ❌ | ❌ | [✅](https://www.linkedin.com/feed/update/urn:li:share:7538859742341775360/) |
 
 ✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
