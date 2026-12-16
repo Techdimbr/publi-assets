@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "02:00",
+    "tema": "noticias",
+    "titulo": "NVIDIA lança IA focada em decisões automatizadas sem uso de textos",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "02h00-noticias.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "falhou",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7538830339486523392/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7538830339486523392"
+    },
+    "comentou": []
+  }
+]
