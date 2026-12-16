@@ -132,5 +132,26 @@
     },
     "ids": {},
     "comentou": []
+  },
+  {
+    "hora": "20:27",
+    "tema": "dica",
+    "titulo": "FIREWALL CORPORATIVO: Seu equipamento está configurado ou só ligado?",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "20h27-dica.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "-"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {},
+    "comentou": []
   }
 ]
