@@ -83,5 +83,32 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "18:19",
+    "tema": "dica",
+    "titulo": "OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "18h19-dica.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122151659253390486",
+      "instagram": "https://www.instagram.com/p/DhEIPHTE_5r/",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7539439122831122432/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122151659253390486",
+      "instagram": "18064983938551630",
+      "linkedin": "urn:li:share:7539439122831122432"
+    },
+    "comentou": [
+      "facebook"
+    ]
   }
 ]
