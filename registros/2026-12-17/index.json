@@ -1,0 +1,29 @@
+[
+  {
+    "hora": "00:52",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: Migração de servidor sem parada para sua PME",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "00h52-servico.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122151518817390486",
+      "instagram": "https://www.instagram.com/p/DhCQV1qlNMW/",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7539175490314461184/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122151518817390486",
+      "instagram": "17979327377942815",
+      "linkedin": "urn:li:share:7539175490314461184"
+    },
+    "comentou": [
+      "facebook"
+    ]
+  }
+]
