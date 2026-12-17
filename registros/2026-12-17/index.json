@@ -25,5 +25,34 @@
     "comentou": [
       "facebook"
     ]
+  },
+  {
+    "hora": "14:12",
+    "tema": "noticias",
+    "titulo": "INTELIGÊNCIA Artificial: ChatGPT ganha controle do computador com riscos",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h12-noticias.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122151625869390486",
+      "instagram": "https://www.instagram.com/p/DhDr5rKGw5U/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4054277276699408787",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7539376826004099072/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122151625869390486",
+      "instagram": "18156773713523350",
+      "instagram_stories": "18109817906636753",
+      "linkedin": "urn:li:share:7539376826004099072"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
   }
 ]
