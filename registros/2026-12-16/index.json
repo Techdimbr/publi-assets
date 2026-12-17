@@ -153,5 +153,26 @@
     },
     "ids": {},
     "comentou": []
+  },
+  {
+    "hora": "22:29",
+    "tema": "servico",
+    "titulo": "DIAGNÓSTICO de TI: descubra falhas ocultas que comprometem a operação da sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "22h29-servico.md",
+    "redes": {
+      "facebook": "falhou",
+      "instagram": "falhou",
+      "instagram_stories": "-",
+      "linkedin": "-"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {},
+    "comentou": []
   }
 ]

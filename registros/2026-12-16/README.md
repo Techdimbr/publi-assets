@@ -11,5 +11,6 @@ Tudo que a automação publicou (ou tentou publicar) neste dia.
 | 17:15 | Notícias de Tecnologia | [NVIDIA lança IA focada em decisões automatizadas sem uso de textos](17h15-noticias.md) | ❌ | ❌ | ❌ | — |
 | 19:09 | Cibersegurança · IA · Hacker | [EXTENSÕES MALiciosas no Firefox visam credenciais corporativas do Banco do Brasil](19h09-hacker.md) | ❌ | ❌ | ❌ | — |
 | 20:27 | Conhecimento | [FIREWALL CORPORATIVO: Seu equipamento está configurado ou só ligado?](20h27-dica.md) | ❌ | ❌ | — | — |
+| 22:29 | TECHDIM · Serviços | [DIAGNÓSTICO de TI: descubra falhas ocultas que comprometem a operação da sua PME](22h29-servico.md) | ❌ | ❌ | — | — |
 
 ✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
