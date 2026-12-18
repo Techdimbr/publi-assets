@@ -5,5 +5,6 @@ Tudo que a automação publicou (ou tentou publicar) neste dia.
 | Hora | Tema | Título | Facebook | Instagram | Stories | LinkedIn |
 |---|---|---|---|---|---|---|
 | 13:45 | Notícias de Tecnologia | [INTELIGÊNCIA Artificial: Impacto real na rotina difere das promessas do mercado](13h45-noticias.md) | [✅](https://www.facebook.com/122132402349390486/posts/122151812511390486) | [✅](https://www.instagram.com/p/DhGNpOyGieb/) | [✅](https://www.instagram.com/stories/techdimbr/4054988662492523109) | [✅](https://www.linkedin.com/feed/update/urn:li:share:7539732502400163840/) |
+| 15:47 | Cibersegurança · IA · Hacker | [BARRACUDA ESG: Vulnerabilidade zero-day permite injeção de comandos com privilégios root](15h47-hacker.md) | [✅](https://www.facebook.com/122132402349390486/posts/122151830649390486) | [✅](https://www.instagram.com/p/DhGbjFICX3S/) | [✅](https://www.instagram.com/stories/techdimbr/4055049819948413117) | [✅](https://www.linkedin.com/feed/update/urn:li:share:7539763061545603072/) |
 
 ✅ publicado · ❌ falhou · ⚠️ rede não configurada · ⏸️ não executado · — não se aplica
