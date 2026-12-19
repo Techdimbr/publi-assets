@@ -27,5 +27,34 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "15:16",
+    "tema": "hacker",
+    "titulo": "BARRACUDA ESG: Nova vulnerabilidade zero-day exige aplicação urgente de patch",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h16-hacker.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122152015431390486",
+      "instagram": "https://www.instagram.com/p/DhI8zLUjqCh/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4055759017321513113",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7540117671011303424/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122152015431390486",
+      "instagram": "18028810805952336",
+      "instagram_stories": "18104343422558351",
+      "linkedin": "urn:li:share:7540117671011303424"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
   }
 ]
