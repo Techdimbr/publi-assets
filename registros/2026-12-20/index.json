@@ -1,0 +1,31 @@
+[
+  {
+    "hora": "13:06",
+    "tema": "noticias",
+    "titulo": "NUVEM CORPORATIVA: Lições da perda de 50TB de dados",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "13h06-noticias.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122152216629390486",
+      "instagram": "https://www.instagram.com/p/DhLStGmjV1D/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4056418258118280994",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7540447337333096449/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122152216629390486",
+      "instagram": "18081422168463560",
+      "instagram_stories": "17976566532192918",
+      "linkedin": "urn:li:share:7540447337333096449"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
+  }
+]
