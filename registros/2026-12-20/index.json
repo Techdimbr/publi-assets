@@ -27,5 +27,34 @@
       "facebook",
       "instagram"
     ]
+  },
+  {
+    "hora": "15:15",
+    "tema": "hacker",
+    "titulo": "CISA alerta para falhas no Acronis Backup exploradas ativamente",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h15-hacker.md",
+    "redes": {
+      "facebook": "publicado",
+      "instagram": "publicado",
+      "instagram_stories": "publicado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/122132402349390486/posts/122152235103390486",
+      "instagram": "https://www.instagram.com/p/DhLhhFejpU9/",
+      "instagram_stories": "https://www.instagram.com/stories/techdimbr/4056483404014586609",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7540479884549206016/"
+    },
+    "ids": {
+      "facebook": "1167193706481148_122152235103390486",
+      "instagram": "18093755072291613",
+      "instagram_stories": "18111453569360752",
+      "linkedin": "urn:li:share:7540479884549206016"
+    },
+    "comentou": [
+      "facebook",
+      "instagram"
+    ]
   }
 ]
