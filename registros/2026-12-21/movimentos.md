@@ -1,0 +1,10 @@
+# Movimentações de 2026-12-21
+
+Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testado.
+
+| Hora | Movimento | Tema | Rede | Detalhe | Origem | Teste | Link |
+|---|---|---|---|---|---|---|---|
+| 17:11 | ▶️ iniciado | Notícias de Tecnologia |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/50888703856) |
+| 17:11 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: PL DA IA: Câmara adia votação para 2027 após forte pressão de empresas — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 17:11 | 🖼️ gerado | Notícias de Tecnologia | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 17:11 | ✅ publicado | Notícias de Tecnologia | linkedin | id urn:li:share:7540871697361543169 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7540871697361543169/) |
