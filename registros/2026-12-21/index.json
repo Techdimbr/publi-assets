@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7540871697361543169"
     },
     "comentou": []
+  },
+  {
+    "hora": "18:59",
+    "tema": "hacker",
+    "titulo": "IVANTI SUSPENDE CLOUD ITSM: Credenciais roubadas expõem Microsoft 365",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "18h59-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7540898848509030400/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7540898848509030400"
+    },
+    "comentou": []
   }
 ]
