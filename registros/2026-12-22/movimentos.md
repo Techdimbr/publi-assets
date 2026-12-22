@@ -8,3 +8,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 14:57 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: OpenAI flexibiliza restrições para cibersegurança com novo modelo GPT-6.2 Cyber — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 14:57 | 🖼️ gerado | Notícias de Tecnologia | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 14:57 | ✅ publicado | Notícias de Tecnologia | linkedin | id urn:li:share:7541200222870458368 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7541200222870458368/) |
+| 17:20 | ▶️ iniciado | Cibersegurança · IA · Hacker |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/51160158023) |
+| 17:20 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: Ataques com IA: Ivanti suspende nuvem ITSM após invasão automatizada — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 17:20 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 17:20 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7541236260258906114 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7541236260258906114/) |

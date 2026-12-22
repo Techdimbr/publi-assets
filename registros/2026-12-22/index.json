@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7541200222870458368"
     },
     "comentou": []
+  },
+  {
+    "hora": "17:20",
+    "tema": "hacker",
+    "titulo": "Ataques com IA: Ivanti suspende nuvem ITSM após invasão automatizada",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "17h20-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541236260258906114/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541236260258906114"
+    },
+    "comentou": []
   }
 ]
