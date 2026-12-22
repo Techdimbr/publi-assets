@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7541236260258906114"
     },
     "comentou": []
+  },
+  {
+    "hora": "19:09",
+    "tema": "dica",
+    "titulo": "MFA corporativo: entenda por que a senha forte já não é suficiente",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "19h09-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541263544961355779/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541263544961355779"
+    },
+    "comentou": []
   }
 ]
