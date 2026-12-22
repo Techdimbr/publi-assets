@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "14:57",
+    "tema": "noticias",
+    "titulo": "OpenAI flexibiliza restrições para cibersegurança com novo modelo GPT-6.2 Cyber",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h57-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541200222870458368/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541200222870458368"
+    },
+    "comentou": []
+  }
+]
