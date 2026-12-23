@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "14:52",
+    "tema": "noticias",
+    "titulo": "CLOUDFLARE reporta salto de 3.000% em chamadas de resposta a ciberataques com avanço da IA",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h52-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541561429347188737/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541561429347188737"
+    },
+    "comentou": []
+  }
+]
