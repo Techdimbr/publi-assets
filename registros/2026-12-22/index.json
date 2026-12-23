@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7541263544961355779"
     },
     "comentou": []
+  },
+  {
+    "hora": "21:35",
+    "tema": "servico",
+    "titulo": "HARDENING: Blindagem avançada de servidores protege contra intrusões",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "21h35-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541300394535092224/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541300394535092224"
+    },
+    "comentou": []
   }
 ]
