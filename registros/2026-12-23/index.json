@@ -44,5 +44,26 @@
       "linkedin": "urn:li:share:7541591816031166465"
     },
     "comentou": []
+  },
+  {
+    "hora": "18:59",
+    "tema": "dica",
+    "titulo": "3 sinais de que sua rede corporativa pode estar vulnerável",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "18h59-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "falhou"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": ""
+    },
+    "ids": {},
+    "comentou": []
   }
 ]

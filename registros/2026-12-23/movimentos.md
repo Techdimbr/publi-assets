@@ -12,3 +12,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 16:53 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: INFRAESTRUTURA DE REDE: Relatório aponta ataques automatizados por IA — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 16:53 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 16:53 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7541591816031166465 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7541591816031166465/) |
+| 18:59 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/51447859222) |
+| 18:59 | 🗓️ planejado | Conhecimento |  | pauta: 3 sinais de que sua rede corporativa pode estar vulnerável — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 18:59 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 18:59 | ❌ falhou | Conhecimento | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 500: {"status":500,"code":"AUTHENTICATION_SERVICE_ERROR","message":"Internal Error"} | agendamento automático |  |  |
