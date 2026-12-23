@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7541561429347188737"
     },
     "comentou": []
+  },
+  {
+    "hora": "16:53",
+    "tema": "hacker",
+    "titulo": "INFRAESTRUTURA DE REDE: Relatório aponta ataques automatizados por IA",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "16h53-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541591816031166465/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541591816031166465"
+    },
+    "comentou": []
   }
 ]
