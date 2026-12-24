@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7541921020803313665"
     },
     "comentou": []
+  },
+  {
+    "hora": "16:54",
+    "tema": "hacker",
+    "titulo": "MICROSOFT ALERTA: Nova falha crítica no protocolo SMB sem correção oficial",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "16h54-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541954468838313984/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541954468838313984"
+    },
+    "comentou": []
   }
 ]
