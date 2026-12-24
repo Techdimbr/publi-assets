@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7541954468838313984"
     },
     "comentou": []
+  },
+  {
+    "hora": "19:01",
+    "tema": "dica",
+    "titulo": "Firewall corporativo: descubra se o seu equipamento está configurado ou só ligado",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "19h01-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541986528411975682/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541986528411975682"
+    },
+    "comentou": []
   }
 ]
