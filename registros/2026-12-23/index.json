@@ -65,5 +65,28 @@
     },
     "ids": {},
     "comentou": []
+  },
+  {
+    "hora": "21:32",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança revela falhas invisíveis",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "21h32-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541661948157898754/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541661948157898754"
+    },
+    "comentou": []
   }
 ]

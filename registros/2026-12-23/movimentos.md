@@ -16,3 +16,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 18:59 | 🗓️ planejado | Conhecimento |  | pauta: 3 sinais de que sua rede corporativa pode estar vulnerável — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 18:59 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 18:59 | ❌ falhou | Conhecimento | linkedin | GET https://api.linkedin.com/v2/userinfo -> HTTP 500: {"status":500,"code":"AUTHENTICATION_SERVICE_ERROR","message":"Internal Error"} | agendamento automático |  |  |
+| 21:32 | ▶️ iniciado | TECHDIM · Serviços |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/51473781823) |
+| 21:32 | 🗓️ planejado | TECHDIM · Serviços |  | pauta: INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança revela falhas invisíveis — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 21:32 | 🖼️ gerado | TECHDIM · Serviços | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 21:32 | ✅ publicado | TECHDIM · Serviços | linkedin | id urn:li:share:7541661948157898754 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7541661948157898754/) |
