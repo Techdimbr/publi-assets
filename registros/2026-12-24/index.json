@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "14:41",
+    "tema": "noticias",
+    "titulo": "IA OFENSIVA: Cloudflare registra salto de 3.000% em chamadas de resposta a ataques",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h41-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7541921020803313665/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7541921020803313665"
+    },
+    "comentou": []
+  }
+]
