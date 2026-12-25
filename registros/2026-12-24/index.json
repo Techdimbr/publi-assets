@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7541986528411975682"
     },
     "comentou": []
+  },
+  {
+    "hora": "21:25",
+    "tema": "servico",
+    "titulo": "Migração de servidor: leve sua infraestrutura sem parar a operação",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "21h25-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7542022603377504256/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7542022603377504256"
+    },
+    "comentou": []
   }
 ]
