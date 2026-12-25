@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7542283271540240384"
     },
     "comentou": []
+  },
+  {
+    "hora": "16:43",
+    "tema": "hacker",
+    "titulo": "PAPERCUT ALERTA: Falhas zero-day sofrem ataques automatizados por IA",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "16h43-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7542313982813184000/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7542313982813184000"
+    },
+    "comentou": []
   }
 ]
