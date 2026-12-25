@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "14:41",
+    "tema": "noticias",
+    "titulo": "Ataque cibernético na Coreia do Sul expõe dados de 860 mil viajantes",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "14h41-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7542283271540240384/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7542283271540240384"
+    },
+    "comentou": []
+  }
+]
