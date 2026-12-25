@@ -12,3 +12,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 16:43 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: PAPERCUT ALERTA: Falhas zero-day sofrem ataques automatizados por IA — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 16:43 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 16:43 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7542313982813184000 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7542313982813184000/) |
+| 18:59 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/51854050627) |
+| 18:59 | 🗓️ planejado | Conhecimento |  | pauta: OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 18:59 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 18:59 | ✅ publicado | Conhecimento | linkedin | id urn:li:share:7542348208182648832 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7542348208182648832/) |
