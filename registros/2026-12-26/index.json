@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7542662012321914880"
     },
     "comentou": []
+  },
+  {
+    "hora": "17:58",
+    "tema": "dica",
+    "titulo": "MFA CORPORATIVO: Por que apenas senhas fortes já não protegem sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "17h58-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7542695280652214272/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7542695280652214272"
+    },
+    "comentou": []
   }
 ]

@@ -12,3 +12,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 15:46 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: ADMINER: Nova falha crítica RCE permite execução de código sem autenticação — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 15:46 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 15:46 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7542662012321914880 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7542662012321914880/) |
+| 17:58 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/52007631870) |
+| 17:58 | 🗓️ planejado | Conhecimento |  | pauta: MFA CORPORATIVO: Por que apenas senhas fortes já não protegem sua PME — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 17:58 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 17:58 | ✅ publicado | Conhecimento | linkedin | id urn:li:share:7542695280652214272 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7542695280652214272/) |
