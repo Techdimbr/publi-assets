@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7542695280652214272"
     },
     "comentou": []
+  },
+  {
+    "hora": "20:49",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA: Diagnóstico revela falhas invisíveis antes de paradas",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "20h49-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7542738471644209152/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7542738471644209152"
+    },
+    "comentou": []
   }
 ]
