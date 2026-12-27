@@ -12,3 +12,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 15:48 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: ATAQUES COM IA: Como o framework ARTEX acelera invasões em empresas — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 15:48 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 15:48 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7543024978116464641 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7543024978116464641/) |
+| 18:29 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/52174175631) |
+| 18:29 | 🗓️ planejado | Conhecimento |  | pauta: Firewall corporativo: descubra se o seu equipamento está configurado ou só ligado — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 18:29 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 18:29 | ✅ publicado | Conhecimento | linkedin | id urn:li:share:7543065444367245313 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7543065444367245313/) |
