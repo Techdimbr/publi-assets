@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "14:21",
+    "tema": "noticias",
+    "titulo": "Ataques cibernéticos globais no Natal expõem riscos em fornecedores e IA",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h21-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543003090757550080/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543003090757550080"
+    },
+    "comentou": []
+  }
+]
