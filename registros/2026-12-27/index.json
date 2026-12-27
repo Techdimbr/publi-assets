@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7543003090757550080"
     },
     "comentou": []
+  },
+  {
+    "hora": "15:48",
+    "tema": "hacker",
+    "titulo": "ATAQUES COM IA: Como o framework ARTEX acelera invasões em empresas",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h48-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543024978116464641/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543024978116464641"
+    },
+    "comentou": []
   }
 ]
