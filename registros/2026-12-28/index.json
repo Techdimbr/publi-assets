@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "18:27",
+    "tema": "noticias",
+    "titulo": "IA CORPORATIVA: Ex-pesquisadores denunciam pressão por segurança em modelos",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "18h27-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543427542590947329/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543427542590947329"
+    },
+    "comentou": []
+  }
+]
