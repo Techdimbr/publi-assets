@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7543065444367245313"
     },
     "comentou": []
+  },
+  {
+    "hora": "21:04",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA TECHDIM: Diagnóstico de TI revela falhas invisíveis na sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "21h04-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543104505161187328/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543104505161187328"
+    },
+    "comentou": []
   }
 ]
