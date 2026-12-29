@@ -1,0 +1,9 @@
+# Registros de 2026-12-29
+
+Tudo que a automação publicou (ou tentou publicar) neste dia.
+
+| Hora | Tema | Título | Facebook | Instagram | Stories | LinkedIn |
+|---|---|---|---|---|---|---|
+| 00:05 | TECHDIM · Serviços | [INFRAESTRUTURA DE TI: Como a gestão técnica contínua evita paradas na sua PME](00h05-servico.md) | ⏸️ | ⏸️ | — | [✅](https://www.linkedin.com/feed/update/urn:li:share:7543512456615133184/) |
+
+✅ publicado · ❌ falhou · ⏸️ pausado / não executado · ⚠️ rede não configurada · — não se aplica

@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "00:05",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA DE TI: Como a gestão técnica contínua evita paradas na sua PME",
+    "curadoria": "Gemini (reserva) — pauta escrita pela API do Gemini (modelo gemini-2.5-flash)",
+    "arquivo": "00h05-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543512456615133184/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543512456615133184"
+    },
+    "comentou": []
+  }
+]
