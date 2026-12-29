@@ -12,3 +12,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 15:46 | 🗓️ planejado | Notícias de Tecnologia |  | pauta: GOOGLE: Hackers roubam código de modelos de IA em ambiente de testes — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 15:46 | 🖼️ gerado | Notícias de Tecnologia | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 15:46 | ✅ publicado | Notícias de Tecnologia | linkedin | id urn:li:share:7543749222370607104 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7543749222370607104/) |
+| 18:08 | ▶️ iniciado | Cibersegurança · IA · Hacker |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/52614155587) |
+| 18:08 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: HALOPSA ALERTA: Zero-day sem autenticação sofre ataques ativos — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 18:08 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 18:08 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7543785127303229440 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7543785127303229440/) |

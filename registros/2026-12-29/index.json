@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7543749222370607104"
     },
     "comentou": []
+  },
+  {
+    "hora": "18:08",
+    "tema": "hacker",
+    "titulo": "HALOPSA ALERTA: Zero-day sem autenticação sofre ataques ativos",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "18h08-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543785127303229440/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543785127303229440"
+    },
+    "comentou": []
   }
 ]
