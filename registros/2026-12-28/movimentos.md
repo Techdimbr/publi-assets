@@ -12,3 +12,7 @@ Tudo que foi planejado, gerado, publicado, comentado, apagado, editado ou testad
 | 20:45 | 🗓️ planejado | Cibersegurança · IA · Hacker |  | pauta: HALOPSA ALERTA: Zero-day sem autenticação sofre ataques ativos — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
 | 20:45 | 🖼️ gerado | Cibersegurança · IA · Hacker | linkedin | 1 imagem(ns) | agendamento automático |  |  |
 | 20:45 | ✅ publicado | Cibersegurança · IA · Hacker | linkedin | id urn:li:share:7543462120617594880 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7543462120617594880/) |
+| 22:09 | ▶️ iniciado | Conhecimento |  | execução iniciada | agendamento automático |  | [abrir](https://github.com/Techdimbr/Publi-midia-Techdim/actions/runs/52422668737) |
+| 22:09 | 🗓️ planejado | Conhecimento |  | pauta: WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede PME — curadoria: Claude (Routine) — pauta do dia | agendamento automático |  |  |
+| 22:09 | 🖼️ gerado | Conhecimento | linkedin | 1 imagem(ns) | agendamento automático |  |  |
+| 22:09 | ✅ publicado | Conhecimento | linkedin | id urn:li:share:7543483289106423808 | agendamento automático |  | [abrir](https://www.linkedin.com/feed/update/urn:li:share:7543483289106423808/) |

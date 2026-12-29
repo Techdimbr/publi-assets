@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7543462120617594880"
     },
     "comentou": []
+  },
+  {
+    "hora": "22:09",
+    "tema": "dica",
+    "titulo": "WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "22h09-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543483289106423808/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543483289106423808"
+    },
+    "comentou": []
   }
 ]
