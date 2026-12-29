@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7543785127303229440"
     },
     "comentou": []
+  },
+  {
+    "hora": "19:44",
+    "tema": "dica",
+    "titulo": "Shadow IT: o risco invisível que ameaça a segurança dos dados da sua PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "19h44-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543809221910425600/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543809221910425600"
+    },
+    "comentou": []
   }
 ]
