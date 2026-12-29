@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7543512456615133184"
     },
     "comentou": []
+  },
+  {
+    "hora": "15:46",
+    "tema": "noticias",
+    "titulo": "GOOGLE: Hackers roubam código de modelos de IA em ambiente de testes",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h46-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7543749222370607104/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7543749222370607104"
+    },
+    "comentou": []
   }
 ]
