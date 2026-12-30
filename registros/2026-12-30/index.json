@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7544106237865402368"
     },
     "comentou": []
+  },
+  {
+    "hora": "17:40",
+    "tema": "hacker",
+    "titulo": "CITRIX NETSCALER: Falha crítica sofre exploração em massa automatizada",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "17h40-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544140256430710785/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544140256430710785"
+    },
+    "comentou": []
   }
 ]
