@@ -1,0 +1,9 @@
+# Registros de 2026-12-30
+
+Tudo que a automação publicou (ou tentou publicar) neste dia.
+
+| Hora | Tema | Título | Facebook | Instagram | Stories | LinkedIn |
+|---|---|---|---|---|---|---|
+| 15:24 | Notícias de Tecnologia | [HARDENING DE ENDPOINTS: Asus recomenda aposentar notebooks antigos por falha](15h24-noticias.md) | ⏸️ | ⏸️ | ⏸️ | [✅](https://www.linkedin.com/feed/update/urn:li:share:7544106237865402368/) |
+
+✅ publicado · ❌ falhou · ⏸️ pausado / não executado · ⚠️ rede não configurada · — não se aplica

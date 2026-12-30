@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "15:24",
+    "tema": "noticias",
+    "titulo": "HARDENING DE ENDPOINTS: Asus recomenda aposentar notebooks antigos por falha",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h24-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544106237865402368/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544106237865402368"
+    },
+    "comentou": []
+  }
+]
