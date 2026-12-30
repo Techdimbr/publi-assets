@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7544140256430710785"
     },
     "comentou": []
+  },
+  {
+    "hora": "19:48",
+    "tema": "dica",
+    "titulo": "Backup que nunca foi restaurado não é garantia de recuperação na PME",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "19h48-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544172652609929216/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544172652609929216"
+    },
+    "comentou": []
   }
 ]
