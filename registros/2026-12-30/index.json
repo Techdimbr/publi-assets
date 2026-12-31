@@ -67,5 +67,28 @@
       "linkedin": "urn:li:share:7544172652609929216"
     },
     "comentou": []
+  },
+  {
+    "hora": "22:10",
+    "tema": "servico",
+    "titulo": "INFRAESTRUTURA TECHDIM: Diagnóstico de infraestrutura revela falhas invisíveis",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "22h10-servico.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544208309155962880/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544208309155962880"
+    },
+    "comentou": []
   }
 ]
