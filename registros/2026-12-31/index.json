@@ -21,5 +21,28 @@
       "linkedin": "urn:li:share:7544472284539830273"
     },
     "comentou": []
+  },
+  {
+    "hora": "17:52",
+    "tema": "hacker",
+    "titulo": "CITRIX NETSCALER: Falha crítica é explorada de forma automatizada por IA",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "17h52-hacker.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544505746617688064/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544505746617688064"
+    },
+    "comentou": []
   }
 ]
