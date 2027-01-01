@@ -44,5 +44,28 @@
       "linkedin": "urn:li:share:7544873970756407296"
     },
     "comentou": []
+  },
+  {
+    "hora": "19:47",
+    "tema": "dica",
+    "titulo": "Phishing moderno: como treinar sua PME para reconhecer golpes atuais",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "19h47-dica.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "-",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544897213013942272/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544897213013942272"
+    },
+    "comentou": []
   }
 ]
