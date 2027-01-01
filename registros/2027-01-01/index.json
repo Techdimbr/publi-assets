@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "15:50",
+    "tema": "noticias",
+    "titulo": "OpenAI: Bug no Codex envia códigos privados mesmo com coleta desativada",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "15h50-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7544837371712860160/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7544837371712860160"
+    },
+    "comentou": []
+  }
+]
