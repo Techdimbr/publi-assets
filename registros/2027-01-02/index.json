@@ -1,0 +1,25 @@
+[
+  {
+    "hora": "14:22",
+    "tema": "noticias",
+    "titulo": "VAZAMENTO EM IA: Plaud sofre incidente de segurança em dados de áudio",
+    "curadoria": "Claude (Routine) — pauta do dia",
+    "arquivo": "14h22-noticias.md",
+    "redes": {
+      "facebook": "pausado",
+      "instagram": "pausado",
+      "instagram_stories": "pausado",
+      "linkedin": "publicado"
+    },
+    "links": {
+      "facebook": "",
+      "instagram": "",
+      "instagram_stories": "",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:share:7545177739331399681/"
+    },
+    "ids": {
+      "linkedin": "urn:li:share:7545177739331399681"
+    },
+    "comentou": []
+  }
+]
